@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+      <h1>On the Apex</h1>
+    <style>
+    h1 {
+    text-align: center;
+    }
+  </style>
+
+  <nav>
+    <a href="index.html">About</a> |
+    <a href="popularity.html">Popularity</a> |
+    <a href="kills.html">Top Character Kill Counts</a> |
+    <a href="evidence.html">Types of Evidence</a> |
+    <a href="lethality.html">Kill vs Death Counts</a> 
+  </nav>
+
+<style>
+    nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+</style>
+
+<style>
+    .chart-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    margin-bottom: 30px;
+}
+</style>
+
+<style>
+    body {
+    background-color: #f4f6f8;
+}
+.chart-card {
+    background: white;
+}
+</style>
+
+
+<div class="chart-card">
+    <h2>How is Evidence Given between Franchises</h2>
+    <p>When comparing the strongest, how does each franchise compare in how they present the evidence. Is it shown directly through feats such as killing
+        another character? Or is it usually stated by other characters?
+    </p>
+
+    <div id="popularity"></div>
+</div>
+
+<link
+href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+rel="stylesheet">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Confidence Heatmap</title>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <style>
+        
+        body {
+    background-color: #f4f6f8;
+    }
+    .chart-card {
+    background: white;
+}
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 30px;
+        }
+
+        #typeFilters {
+            margin-bottom: 20px;
+        }
+
+        #typeFilters label {
+            margin-right: 15px;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 8px;
+            border-radius: 4px;
+            pointer-events: none;
+            opacity: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Evidence within Franchises</h1>
+
+    <p>
+        Heatmap showing citation evidence whether shown or stated across franchises.
+    </p>
+
+    <div id="typeFilters"></div>
+
+    <div id="confidenceChart"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+    <script src="heatmap.js"></script>
+
+</body>
+
+<footer>
+    Data Source: CitedFeats and TidyTuesday
+</footer>
+
+<style>
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+</style>
+
+</html>

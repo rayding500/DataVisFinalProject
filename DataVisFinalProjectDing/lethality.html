@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <h1>On the Apex</h1>
+  <style>
+    h1 {
+    text-align: center;
+    }
+  </style>
+
+  <nav>
+    <a href="index.html">About</a> |
+    <a href="popularity.html">Popularity</a> |
+    <a href="kills.html">Top Character Kill Counts</a> |
+    <a href="evidence.html">Types of Evidence</a> |
+    <a href="lethality.html">Kill vs Death Counts</a> 
+  </nav>
+
+  <style>
+    nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+</style>
+
+<style>
+    .chart-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    margin-bottom: 30px;
+}
+</style>
+
+<div class="chart-card">
+    <h2>Kill Concentration in Franchises</h2>
+    <p>Whether one character does most of the killing or it's spread throughout characters, and whether the top killers hold the number 1 spots
+        within their franchises.
+    </p>
+
+    <div id="popularity"></div>
+</div>
+
+<style>
+    body {
+    background-color: #f4f6f8;
+}
+.chart-card {
+    background: white;
+}
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Kill vs Death Counts</title>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 30px;
+        }
+
+        #typeFilters {
+            margin-bottom: 20px;
+        }
+
+        #typeFilters label {
+            margin-right: 15px;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: white;
+            border: 1px solid #ccc;
+            padding: 8px;
+            border-radius: 4px;
+            pointer-events: none;
+            opacity: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <h1>Kill Concentration in Franchises</h1>
+
+<h3>Whether one character does most of the killing or it's spread throughout characters.</h3>
+
+    <div id="typeFilters"></div>
+
+    <div id="lethality"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+
+    <script src="lethality.js"></script>
+
+</body>
+
+<footer>
+    Data Source: CitedFeats and TidyTuesday
+</footer>
+
+<style>
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+</style>
+
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <body>
+  <h1>On the Apex</h1>
+    <style>
+    h1 {
+    text-align: center;
+    }
+  </style>
+
+  <nav>
+    <a href="index.html">About</a> |
+    <a href="popularity.html">Popularity</a> |
+    <a href="kills.html">Top Character Kill Counts</a> |
+    <a href="evidence.html">Types of Evidence</a> |
+    <a href="lethality.html">Kill vs Death Counts</a> 
+  </nav>
+
+  <style>
+    nav {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2563eb;
+}
+</style>
+
+<style>
+    .chart-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.08);
+    margin-bottom: 30px;
+}
+</style>
+
+<style>
+    body {
+    background-color: #f4f6f8;
+}
+.chart-card {
+    background: white;
+}
+</style>
+
+<div class="chart-card">
+    <h2>Top Killer by Franchise</h2>
+    <p>Comparing the rank one characters across franchises and number of kill events as in killings in a certain time period 
+        each character has. Franchises with rank 1 of no deaths are deselected
+        automatically. What's most interesting is that there's a large number where the number 1 rank has no kills. </p>
+
+    <div id="popularity"></div>
+</div>
+
+<head>
+  <meta charset="utf-8">
+  <title>Top Character Kill Counts</title>
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+    margin: 2rem;
+  }
+
+  h2 {
+    margin-top: 2.5rem;
+  }
+
+  .franchise {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 20px;
+  }
+
+  svg {
+    overflow: visible;
+  }
+
+  #filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 6px;
+    margin-bottom: 20px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #f8f8f8;
+  }
+
+  #filters label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 14px;
+  }
+
+  #filters input {
+    margin: 0;
+  }
+</style>
+</head>
+<body>
+<h1>Top Character Kill Counts</h1>
+
+<h3>Show Franchises</h3>
+<div id="filters"></div>
+
+  <div id="topCompares"></div>
+
+  <!-- 1. D3 from the internet -->
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <!-- 2. Our data, then our charts (order matters!) -->
+  <script src="topCompares.js"></script>
+  <!-- 3. Setup check -->
+  <script>
+    d3.select("#hello").text("Hello D3! Version " + d3.version);
+  </script>
+</body>
+
+<footer>
+    Data Source: CitedFeats and TidyTuesday
+</footer>
+
+<style>
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+</style>
+
+</html>
